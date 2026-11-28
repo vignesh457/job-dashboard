@@ -1,6 +1,6 @@
 # Job Application Board
 
-_Last updated: 2026-11-27 14:08 UTC — 95 open matching roles_
+_Last updated: 2026-11-28 13:24 UTC — 92 open matching roles_
 
 Tick a box after you apply — your progress is preserved across daily runs.
 
@@ -24,7 +24,6 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **Sauce Labs** — [Senior Software Engineer (Python, Infrastructure, IAM)](https://job-boards.greenhouse.io/saucelabs/jobs/8303361) · Gurgaon, India · posted 2026-11-25 <!-- id:greenhouse-saucelabs-8303361 -->
 - [ ] **Sauce Labs** — [Web Developer](https://job-boards.greenhouse.io/saucelabs/jobs/8402700) · Gurgaon, India · posted 2026-11-25 <!-- id:greenhouse-saucelabs-8402700 -->
 - [ ] **Samsara** — [Senior Software Engineer II ](https://www.samsara.com/company/careers/roles/7266569?gh_jid=7266569) · Bengaluru - BLR1 · posted 2026-11-25 <!-- id:greenhouse-samsara-7266569 -->
-- [ ] **Okta** — [Senior Software Engineer - SRE](https://www.okta.com/company/careers/opportunity/8263916?gh_jid=8263916) · Bengaluru, India · posted 2026-11-25 <!-- id:greenhouse-okta-8263916 -->
 - [ ] **Grab** — [Senior Software Engineer, Mobile (iOS)](https://jobs.smartrecruiters.com/grab/744000163621319) · Bangalore · posted 2026-11-25 <!-- id:smartrecruiters-grab-744000163621319 -->
 - [ ] **DigiCert** — [Senior Frontend Developer - AI Trust](https://www.digicert.com/careers/?gh_jid=8907140002) · India, Bangalore · posted 2026-11-25 <!-- id:greenhouse-digicert-8907140002 -->
 - [ ] **DigiCert** — [Senior Software Development Engineer in Test](https://www.digicert.com/careers/?gh_jid=8907074002) · India, Bangalore · posted 2026-11-25 <!-- id:greenhouse-digicert-8907074002 -->
@@ -97,5 +96,3 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **ZoomInfo** — [Senior Software Engineer](https://www.zoominfo.com/careers?gh_jid=8822475002) · Bengaluru, Karnataka, India · posted 2026-10-30 <!-- id:greenhouse-zoominfo-8822475002 -->
 - [ ] **ZoomInfo** — [Senior Software Engineer](https://www.zoominfo.com/careers?gh_jid=8226018002) · Bengaluru, Karnataka, India · posted 2026-10-30 <!-- id:greenhouse-zoominfo-8226018002 -->
 - [ ] **Coinbase** — [Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213) · Remote - India · posted 2026-10-30 <!-- id:greenhouse-coinbase-8325213 -->
-- [ ] **Apollo.io** — [Senior Software Engineer I](https://job-boards.greenhouse.io/apolloio/jobs/6116404004) · Hybrid, Bangalore · posted 2026-10-28 <!-- id:greenhouse-apolloio-6116404004 -->
-- [ ] **Apollo.io** — [Senior Software Engineer II](https://job-boards.greenhouse.io/apolloio/jobs/6130765004) · Hybrid, Bangalore · posted 2026-10-28 <!-- id:greenhouse-apolloio-6130765004 -->

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27 14:08 UTC",
+  "generated_at": "2026-11-28 13:24 UTC",
   "jobs": [
     {
       "id": "lever-meesho-1d628f96-a365-441f-967d-11e647d2f587",
@@ -8,7 +8,7 @@
       "location": "Bangalore, Karnataka",
       "url": "https://jobs.lever.co/meesho/1d628f96-a365-441f-967d-11e647d2f587",
       "posted_date": "2026-11-27",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -18,7 +18,7 @@
       "location": "Bengaluru",
       "url": "https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244",
       "posted_date": "2026-11-27",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -167,16 +167,6 @@
       "title": "Senior Software Engineer, Mobile (iOS)",
       "location": "Bangalore",
       "url": "https://jobs.smartrecruiters.com/grab/744000163621319",
-      "posted_date": "2026-11-25",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-okta-8263916",
-      "company": "Okta",
-      "title": "Senior Software Engineer - SRE",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8263916?gh_jid=8263916",
       "posted_date": "2026-11-25",
       "is_new": false,
       "applied": false
@@ -498,7 +488,7 @@
       "location": "Bangalore, Karnataka",
       "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
       "posted_date": "2026-11-18",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -508,7 +498,7 @@
       "location": "Bangalore, Karnataka",
       "url": "https://jobs.lever.co/meesho/9ae5ca62-3b5f-4bc4-9986-5c475f597223",
       "posted_date": "2026-11-18",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -928,26 +918,6 @@
       "location": "Bengaluru, Karnataka, India",
       "url": "https://www.zoominfo.com/careers?gh_jid=8226018002",
       "posted_date": "2026-10-30",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-apolloio-6116404004",
-      "company": "Apollo.io",
-      "title": "Senior Software Engineer I",
-      "location": "Hybrid, Bangalore",
-      "url": "https://job-boards.greenhouse.io/apolloio/jobs/6116404004",
-      "posted_date": "2026-10-28",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-apolloio-6130765004",
-      "company": "Apollo.io",
-      "title": "Senior Software Engineer II",
-      "location": "Hybrid, Bangalore",
-      "url": "https://job-boards.greenhouse.io/apolloio/jobs/6130765004",
-      "posted_date": "2026-10-28",
       "is_new": false,
       "applied": false
     }
