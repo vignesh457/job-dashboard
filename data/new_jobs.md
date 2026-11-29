@@ -963,3 +963,7 @@
 - **Meesho** — [Software Engineer I - Backend  (Kirana Club)](https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702) (Bangalore, Karnataka) — posted 2026-11-18
 - **Meesho** — [Software Engineer II — Backend (Kirana Club)](https://jobs.lever.co/meesho/9ae5ca62-3b5f-4bc4-9986-5c475f597223) (Bangalore, Karnataka) — posted 2026-11-18
 - **Okta** — [Senior Fullstack Engineer (Java Heavy + Front End)](https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244) (Bengaluru) — posted 2026-11-27
+
+## 2026-11-29 13:39 UTC — 1 new matching roles
+
+- **Okta** — [Senior Software Engineer - (Java & System design)](https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376) (Bengaluru) — posted 2026-11-28

@@ -1,9 +1,12 @@
 # Job Application Board
 
-_Last updated: 2026-11-28 13:24 UTC — 92 open matching roles_
+_Last updated: 2026-11-29 13:39 UTC — 93 open matching roles_
 
 Tick a box after you apply — your progress is preserved across daily runs.
 
+- [ ] **Databricks** — [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · posted 2026-11-29 <!-- id:greenhouse-databricks-8829029002 -->
+- [ ] **Databricks** — [Sr Software Engineer - Agentic Applications (Full Stack)](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002) · Bengaluru, India · posted 2026-11-29 <!-- id:greenhouse-databricks-8679982002 -->
+- [ ] **Okta** — [Senior Software Engineer - (Java & System design)](https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376) · Bengaluru · posted 2026-11-28 <!-- id:greenhouse-okta-7780376 -->
 - [ ] **Okta** — [Senior Fullstack Engineer (Java Heavy + Front End)](https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244) · Bengaluru · posted 2026-11-27 <!-- id:greenhouse-okta-8239244 -->
 - [ ] **Meesho** — [Senior Software Engineer - Backend (Kirana Club)](https://jobs.lever.co/meesho/1d628f96-a365-441f-967d-11e647d2f587) · Bangalore, Karnataka · posted 2026-11-27 <!-- id:lever-meesho-1d628f96-a365-441f-967d-11e647d2f587 -->
 - [ ] **StockX** — [Software Development Engineer in Test](https://job-boards.greenhouse.io/stockx/jobs/8603944002) · Bangalore, India · posted 2026-11-26 <!-- id:greenhouse-stockx-8603944002 -->
@@ -28,7 +31,6 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **DigiCert** — [Senior Frontend Developer - AI Trust](https://www.digicert.com/careers/?gh_jid=8907140002) · India, Bangalore · posted 2026-11-25 <!-- id:greenhouse-digicert-8907140002 -->
 - [ ] **DigiCert** — [Senior Software Development Engineer in Test](https://www.digicert.com/careers/?gh_jid=8907074002) · India, Bangalore · posted 2026-11-25 <!-- id:greenhouse-digicert-8907074002 -->
 - [ ] **DigiCert** — [Software Engineer - Fullstack](https://www.digicert.com/careers/?gh_jid=8929241002) · India, Bangalore · posted 2026-11-25 <!-- id:greenhouse-digicert-8929241002 -->
-- [ ] **Databricks** — [Software Engineer, Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · posted 2026-11-25 <!-- id:greenhouse-databricks-8829029002 -->
 - [ ] **Mindtickle** — [SDE-III](https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21) · Pune, Maharashtra · posted 2026-11-24 <!-- id:lever-mindtickle-2f32712f-bc84-4485-b2fb-99e167f54e21 -->
 - [ ] **Databricks** — [Senior Software Engineer - Backend Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002) · Bengaluru, India · posted 2026-11-24 <!-- id:greenhouse-databricks-7647294002 -->
 - [ ] **Databricks** — [Senior Software Engineer - Data + AI Observability](https://databricks.com/company/careers/open-positions/job?gh_jid=7897431002) · Bengaluru, India · posted 2026-11-24 <!-- id:greenhouse-databricks-7897431002 -->
@@ -51,7 +53,6 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **Graviton Research Capital** — [Software Engineer (C++)](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/4004920002) · Gurugram, Haryana, India · posted 2026-11-19 <!-- id:greenhouse-gravitonresearchcapital-4004920002 -->
 - [ ] **Graviton Research Capital** — [Software Engineer- Python](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8147013002) · Gurugram, Haryana, India · posted 2026-11-19 <!-- id:greenhouse-gravitonresearchcapital-8147013002 -->
 - [ ] **Databricks** — [Senior SAP Developer](https://databricks.com/company/careers/open-positions/job?gh_jid=8679980002) · Bengaluru, India · posted 2026-11-19 <!-- id:greenhouse-databricks-8679980002 -->
-- [ ] **Databricks** — [Sr Software Engineer - Agentic Applications (Full Stack)](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002) · Bengaluru, India · posted 2026-11-19 <!-- id:greenhouse-databricks-8679982002 -->
 - [ ] **PubMatic** — [Senior / Software Engineer - Data Analytics ](https://pubmatic.com/job/?gh_jid=5146913008) · Pune, IN · posted 2026-11-18 <!-- id:greenhouse-pubmatic-5146913008 -->
 - [ ] **Okta** — [Demo Engineering Developer](https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182) · Bengaluru, India · posted 2026-11-18 <!-- id:greenhouse-okta-8377182 -->
 - [ ] **Meesho** — [Software Engineer I - Backend  (Kirana Club)](https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702) · Bangalore, Karnataka · posted 2026-11-18 <!-- id:lever-meesho-73db1822-f3de-4f9f-a2b3-944ea0b03702 -->

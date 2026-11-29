@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-11-28 13:24 UTC",
+  "generated_at": "2026-11-29 13:39 UTC",
   "jobs": [
+    {
+      "id": "greenhouse-databricks-8829029002",
+      "company": "Databricks",
+      "title": "Software Engineer (Infrastructure)",
+      "location": "Bengaluru, India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+      "posted_date": "2026-11-29",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-databricks-8679982002",
+      "company": "Databricks",
+      "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+      "location": "Bengaluru, India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+      "posted_date": "2026-11-29",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-okta-7780376",
+      "company": "Okta",
+      "title": "Senior Software Engineer - (Java & System design)",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376",
+      "posted_date": "2026-11-28",
+      "is_new": true,
+      "applied": false
+    },
     {
       "id": "lever-meesho-1d628f96-a365-441f-967d-11e647d2f587",
       "company": "Meesho",
@@ -118,16 +148,6 @@
       "location": "Bangalore, India",
       "url": "https://job-boards.greenhouse.io/stockx/jobs/8603944002",
       "posted_date": "2026-11-26",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-databricks-8829029002",
-      "company": "Databricks",
-      "title": "Software Engineer, Infrastructure",
-      "location": "Bengaluru, India",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-      "posted_date": "2026-11-25",
       "is_new": false,
       "applied": false
     },
@@ -337,16 +357,6 @@
       "title": "Senior SAP Developer",
       "location": "Bengaluru, India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679980002",
-      "posted_date": "2026-11-19",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-databricks-8679982002",
-      "company": "Databricks",
-      "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
-      "location": "Bengaluru, India",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
       "posted_date": "2026-11-19",
       "is_new": false,
       "applied": false
