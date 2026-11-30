@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-11-29 13:39 UTC",
+  "generated_at": "2026-11-30 15:56 UTC",
   "jobs": [
+    {
+      "id": "greenhouse-adyen-8111703",
+      "company": "Adyen",
+      "title": "Senior Software Engineer (Java)",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8111703",
+      "posted_date": "2026-11-30",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-adyen-8111699",
+      "company": "Adyen",
+      "title": "Software Engineer (Java) - Authentication & Tokenization",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8111699",
+      "posted_date": "2026-11-30",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-newrelic-5395056008",
+      "company": "New Relic",
+      "title": "Software Engineer 2",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008",
+      "posted_date": "2026-11-30",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-pubmatic-5146913008",
+      "company": "PubMatic",
+      "title": "Senior/Software Engineer - Data Analytics ",
+      "location": "Pune, IN",
+      "url": "https://pubmatic.com/job/?gh_jid=5146913008",
+      "posted_date": "2026-11-30",
+      "is_new": false,
+      "applied": false
+    },
     {
       "id": "greenhouse-databricks-8829029002",
       "company": "Databricks",
@@ -28,7 +68,7 @@
       "location": "Bengaluru",
       "url": "https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376",
       "posted_date": "2026-11-28",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -492,41 +532,11 @@
       "applied": false
     },
     {
-      "id": "lever-meesho-73db1822-f3de-4f9f-a2b3-944ea0b03702",
-      "company": "Meesho",
-      "title": "Software Engineer I - Backend  (Kirana Club)",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
-      "posted_date": "2026-11-18",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "lever-meesho-9ae5ca62-3b5f-4bc4-9986-5c475f597223",
-      "company": "Meesho",
-      "title": "Software Engineer II \u2014 Backend (Kirana Club)",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/9ae5ca62-3b5f-4bc4-9986-5c475f597223",
-      "posted_date": "2026-11-18",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "greenhouse-okta-8377182",
       "company": "Okta",
       "title": "Demo Engineering Developer",
       "location": "Bengaluru, India",
       "url": "https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182",
-      "posted_date": "2026-11-18",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-pubmatic-5146913008",
-      "company": "PubMatic",
-      "title": "Senior / Software Engineer - Data Analytics ",
-      "location": "Pune, IN",
-      "url": "https://pubmatic.com/job/?gh_jid=5146913008",
       "posted_date": "2026-11-18",
       "is_new": false,
       "applied": false
@@ -577,16 +587,6 @@
       "title": "Senior Software Engineer",
       "location": "Bengaluru, India",
       "url": "https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577",
-      "posted_date": "2026-11-16",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-okta-8263823",
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8263823?gh_jid=8263823",
       "posted_date": "2026-11-16",
       "is_new": false,
       "applied": false
@@ -717,26 +717,6 @@
       "title": "Senior Software Engineer, Care Automation",
       "location": "Bangalore",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8184675",
-      "posted_date": "2026-11-13",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "lever-turvo-5e981703-698d-46e1-bf1a-177ba8d055ea",
-      "company": "Turvo",
-      "title": "Senior Software Engineer",
-      "location": "Hyderabad",
-      "url": "https://jobs.lever.co/turvo/5e981703-698d-46e1-bf1a-177ba8d055ea",
-      "posted_date": "2026-11-13",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "lever-turvo-d0717ecd-1b7c-4233-be83-c2c700646a07",
-      "company": "Turvo",
-      "title": "Software Engineer",
-      "location": "Hyderabad",
-      "url": "https://jobs.lever.co/turvo/d0717ecd-1b7c-4233-be83-c2c700646a07",
       "posted_date": "2026-11-13",
       "is_new": false,
       "applied": false
@@ -898,36 +878,6 @@
       "location": "Pune",
       "url": "https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918",
       "posted_date": "2026-11-03",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-coinbase-8325213",
-      "company": "Coinbase",
-      "title": "Senior Software Engineer - Data Platform",
-      "location": "Remote - India",
-      "url": "https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213",
-      "posted_date": "2026-10-30",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-zoominfo-8822475002",
-      "company": "ZoomInfo",
-      "title": "Senior Software Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.zoominfo.com/careers?gh_jid=8822475002",
-      "posted_date": "2026-10-30",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-zoominfo-8226018002",
-      "company": "ZoomInfo",
-      "title": "Senior Software Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.zoominfo.com/careers?gh_jid=8226018002",
-      "posted_date": "2026-10-30",
       "is_new": false,
       "applied": false
     }

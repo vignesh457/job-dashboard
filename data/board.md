@@ -1,9 +1,13 @@
 # Job Application Board
 
-_Last updated: 2026-11-29 13:39 UTC — 93 open matching roles_
+_Last updated: 2026-11-30 15:56 UTC — 88 open matching roles_
 
 Tick a box after you apply — your progress is preserved across daily runs.
 
+- [ ] **PubMatic** — [Senior/Software Engineer - Data Analytics ](https://pubmatic.com/job/?gh_jid=5146913008) · Pune, IN · posted 2026-11-30 <!-- id:greenhouse-pubmatic-5146913008 -->
+- [ ] **New Relic** — [Software Engineer 2](https://job-boards.greenhouse.io/newrelic/jobs/5395056008) · Bangalore, India · posted 2026-11-30 <!-- id:greenhouse-newrelic-5395056008 -->
+- [ ] **Adyen** — [Senior Software Engineer (Java)](https://job-boards.greenhouse.io/adyen/jobs/8111703) · Bengaluru · posted 2026-11-30 <!-- id:greenhouse-adyen-8111703 -->
+- [ ] **Adyen** — [Software Engineer (Java) - Authentication & Tokenization](https://job-boards.greenhouse.io/adyen/jobs/8111699) · Bengaluru · posted 2026-11-30 <!-- id:greenhouse-adyen-8111699 -->
 - [ ] **Databricks** — [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · posted 2026-11-29 <!-- id:greenhouse-databricks-8829029002 -->
 - [ ] **Databricks** — [Sr Software Engineer - Agentic Applications (Full Stack)](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002) · Bengaluru, India · posted 2026-11-29 <!-- id:greenhouse-databricks-8679982002 -->
 - [ ] **Okta** — [Senior Software Engineer - (Java & System design)](https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376) · Bengaluru · posted 2026-11-28 <!-- id:greenhouse-okta-7780376 -->
@@ -53,10 +57,7 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **Graviton Research Capital** — [Software Engineer (C++)](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/4004920002) · Gurugram, Haryana, India · posted 2026-11-19 <!-- id:greenhouse-gravitonresearchcapital-4004920002 -->
 - [ ] **Graviton Research Capital** — [Software Engineer- Python](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8147013002) · Gurugram, Haryana, India · posted 2026-11-19 <!-- id:greenhouse-gravitonresearchcapital-8147013002 -->
 - [ ] **Databricks** — [Senior SAP Developer](https://databricks.com/company/careers/open-positions/job?gh_jid=8679980002) · Bengaluru, India · posted 2026-11-19 <!-- id:greenhouse-databricks-8679980002 -->
-- [ ] **PubMatic** — [Senior / Software Engineer - Data Analytics ](https://pubmatic.com/job/?gh_jid=5146913008) · Pune, IN · posted 2026-11-18 <!-- id:greenhouse-pubmatic-5146913008 -->
 - [ ] **Okta** — [Demo Engineering Developer](https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182) · Bengaluru, India · posted 2026-11-18 <!-- id:greenhouse-okta-8377182 -->
-- [ ] **Meesho** — [Software Engineer I - Backend  (Kirana Club)](https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702) · Bangalore, Karnataka · posted 2026-11-18 <!-- id:lever-meesho-73db1822-f3de-4f9f-a2b3-944ea0b03702 -->
-- [ ] **Meesho** — [Software Engineer II — Backend (Kirana Club)](https://jobs.lever.co/meesho/9ae5ca62-3b5f-4bc4-9986-5c475f597223) · Bangalore, Karnataka · posted 2026-11-18 <!-- id:lever-meesho-9ae5ca62-3b5f-4bc4-9986-5c475f597223 -->
 - [ ] **Sutherland** — [Software Full stack Developer](https://jobs.smartrecruiters.com/sutherland/744000161998729) · Bengaluru · posted 2026-11-17 <!-- id:smartrecruiters-sutherland-744000161998729 -->
 - [ ] **PubMatic** — [Senior/Software Engineer (Agentic AI)](https://pubmatic.com/job/?gh_jid=5250558008) · Pune, IN · posted 2026-11-17 <!-- id:greenhouse-pubmatic-5250558008 -->
 - [ ] **ixigo** — [Senior Software Engineer - Android](https://jobs.smartrecruiters.com/ixigo/744000161996199) · Gurugram · posted 2026-11-17 <!-- id:smartrecruiters-ixigo-744000161996199 -->
@@ -65,7 +66,6 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **Rubrik** — [Software Engineer ](https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847) · bangalore · posted 2026-11-16 <!-- id:greenhouse-rubrik-8349847 -->
 - [ ] **PubMatic** — [Senior/Software Engineer - Java (Core Platform, Commerce Media)](https://pubmatic.com/job/?gh_jid=5173030008) · Pune, IN · posted 2026-11-16 <!-- id:greenhouse-pubmatic-5173030008 -->
 - [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577) · Bengaluru, India · posted 2026-11-16 <!-- id:greenhouse-okta-8345577 -->
-- [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8263823?gh_jid=8263823) · Bengaluru, India · posted 2026-11-16 <!-- id:greenhouse-okta-8263823 -->
 - [ ] **Okta** — [Senior Software Engineer - Android](https://www.okta.com/company/careers/opportunity/8333118?gh_jid=8333118) · Bengaluru, India · posted 2026-11-16 <!-- id:greenhouse-okta-8333118 -->
 - [ ] **Okta** — [Senior Software Engineer, Customer Dev Tools (Auth0)](https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501) · Bengaluru, India · posted 2026-11-16 <!-- id:greenhouse-okta-8113501 -->
 - [ ] **Okta** — [Senior Software Engineer - Full Stack](https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731) · Bengaluru, India · posted 2026-11-16 <!-- id:greenhouse-okta-8317731 -->
@@ -74,8 +74,6 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **Okta** — [Senior Software Engineer - Java Developer](https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446) · Bengaluru, India · posted 2026-11-16 <!-- id:greenhouse-okta-7529446 -->
 - [ ] **Okta** — [Senior Software Engineer (NetSuite Developer)](https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916) · Bengaluru, India · posted 2026-11-16 <!-- id:greenhouse-okta-8154916 -->
 - [ ] **JazzX AI** — [Senior Software Engineer - AGI Platform](https://job-boards.greenhouse.io/jazzx-ai/jobs/5476595008) · Bengaluru, Karnataka · posted 2026-11-16 <!-- id:greenhouse-jazzx-ai-5476595008 -->
-- [ ] **Turvo** — [Senior Software Engineer](https://jobs.lever.co/turvo/5e981703-698d-46e1-bf1a-177ba8d055ea) · Hyderabad · posted 2026-11-13 <!-- id:lever-turvo-5e981703-698d-46e1-bf1a-177ba8d055ea -->
-- [ ] **Turvo** — [Software Engineer](https://jobs.lever.co/turvo/d0717ecd-1b7c-4233-be83-c2c700646a07) · Hyderabad · posted 2026-11-13 <!-- id:lever-turvo-d0717ecd-1b7c-4233-be83-c2c700646a07 -->
 - [ ] **Toast** — [Senior Software Engineer, Care Automation](https://careers.toasttab.com/jobs?gh_jid=8184675) · Bangalore · posted 2026-11-13 <!-- id:greenhouse-toast-8184675 -->
 - [ ] **JobTwine** — [Frontend Engineer-2 (131126)](https://jobs.lever.co/jobtwine/e3f4de6b-e370-4358-be2e-e2528bd2fa58) · Hyderabad · posted 2026-11-13 <!-- id:lever-jobtwine-e3f4de6b-e370-4358-be2e-e2528bd2fa58 -->
 - [ ] **Rubrik** — [ Software Engineer - UI Test](https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184) · Bangalore, India · posted 2026-11-12 <!-- id:greenhouse-rubrik-8377184 -->
@@ -94,6 +92,3 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **Rubrik** — [Senior Software Engineer - Enterprise AI](https://www.rubrik.com/company/careers/departments/job.8273699?gh_jid=8273699) · Bangalore · posted 2026-11-03 <!-- id:greenhouse-rubrik-8273699 -->
 - [ ] **Rubrik** — [Software Engineer (CPD) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) · Bangalore · posted 2026-11-03 <!-- id:greenhouse-rubrik-8166537 -->
 - [ ] **Rubrik** — [Software Engineer - IAM](https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918) · Pune · posted 2026-11-03 <!-- id:greenhouse-rubrik-7956918 -->
-- [ ] **ZoomInfo** — [Senior Software Engineer](https://www.zoominfo.com/careers?gh_jid=8822475002) · Bengaluru, Karnataka, India · posted 2026-10-30 <!-- id:greenhouse-zoominfo-8822475002 -->
-- [ ] **ZoomInfo** — [Senior Software Engineer](https://www.zoominfo.com/careers?gh_jid=8226018002) · Bengaluru, Karnataka, India · posted 2026-10-30 <!-- id:greenhouse-zoominfo-8226018002 -->
-- [ ] **Coinbase** — [Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213) · Remote - India · posted 2026-10-30 <!-- id:greenhouse-coinbase-8325213 -->

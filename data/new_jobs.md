@@ -967,3 +967,9 @@
 ## 2026-11-29 13:39 UTC — 1 new matching roles
 
 - **Okta** — [Senior Software Engineer - (Java & System design)](https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376) (Bengaluru) — posted 2026-11-28
+
+## 2026-11-30 15:56 UTC — 3 new matching roles
+
+- **Adyen** — [Senior Software Engineer (Java)](https://job-boards.greenhouse.io/adyen/jobs/8111703) (Bengaluru) — posted 2026-11-30
+- **Adyen** — [Software Engineer (Java) - Authentication & Tokenization](https://job-boards.greenhouse.io/adyen/jobs/8111699) (Bengaluru) — posted 2026-11-30
+- **New Relic** — [Software Engineer 2](https://job-boards.greenhouse.io/newrelic/jobs/5395056008) (Bangalore, India) — posted 2026-11-30
