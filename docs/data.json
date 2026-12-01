@@ -1,6 +1,176 @@
 {
-  "generated_at": "2026-11-30 15:56 UTC",
+  "generated_at": "2026-12-01 22:57 UTC",
   "jobs": [
+    {
+      "id": "greenhouse-coinbase-8165441",
+      "company": "Coinbase",
+      "title": "Software Engineer, Security Platform",
+      "location": "Remote - India",
+      "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-commvault-5440365008",
+      "company": "Commvault",
+      "title": "Software Engineer (Python)",
+      "location": "Bangalore, India; Hyderbad, India; Pune, India",
+      "url": "https://job-boards.greenhouse.io/commvault/jobs/5440365008",
+      "posted_date": "2026-12-01",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-glance-8054888",
+      "company": "Glance",
+      "title": "SDE III - Data Engineering",
+      "location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/glance/jobs/8054888",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-glance-7213752",
+      "company": "Glance",
+      "title": "SDE IV - GPU Engineer",
+      "location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/glance/jobs/7213752",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-inmobi-6898755",
+      "company": "InMobi Advertising",
+      "title": "Machine Learning Engineer II - Backend",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/6898755",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-inmobi-8073988",
+      "company": "InMobi Advertising",
+      "title": "SDE II - AI",
+      "location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8073988",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-newrelic-5395056008",
+      "company": "New Relic",
+      "title": "Software Engineer 2",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-pubmatic-5250558008",
+      "company": "PubMatic",
+      "title": "Senior/Software Engineer - Agentic AI",
+      "location": "Pune, IN",
+      "url": "https://pubmatic.com/job/?gh_jid=5250558008",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-pubmatic-5404529008",
+      "company": "PubMatic",
+      "title": "Senior Software Engineer - Golang, Linux/Unix, Cloud, Agile Development",
+      "location": "Pune, IN",
+      "url": "https://pubmatic.com/job/?gh_jid=5404529008",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-rubrik-8349850",
+      "company": "Rubrik",
+      "title": "Senior Software Engineer - CPD ",
+      "location": "Bengaluru",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8349850?gh_jid=8349850",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-rubrik-8349847",
+      "company": "Rubrik",
+      "title": "Software Engineer ",
+      "location": "bangalore",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-rubrik-8327940",
+      "company": "Rubrik",
+      "title": "Software Engineer - Cloud Native Protection",
+      "location": "Bangalore ",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-rubrik-7956918",
+      "company": "Rubrik",
+      "title": "Software Engineer - IAM",
+      "location": "Pune",
+      "url": "https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-rubrik-8377184",
+      "company": "Rubrik",
+      "title": " Software Engineer - UI Test",
+      "location": "Bangalore, India",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-rubrik-8413157",
+      "company": "Rubrik",
+      "title": "Software Engineer (UI) - Winter Intern",
+      "location": "Bangalore",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "smartrecruiters-servicenow-744000164530265",
+      "company": "ServiceNow",
+      "title": "Senior Workday Integration Developer",
+      "location": "Hyderabad",
+      "url": "https://jobs.smartrecruiters.com/servicenow/744000164530265",
+      "posted_date": "2026-12-01",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-zscaler-5298643007",
+      "company": "Zscaler",
+      "title": "Senior Software Development Engineer",
+      "location": "Bangalore, IND; Mohali, IND",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
+      "posted_date": "2026-12-01",
+      "is_new": true,
+      "applied": false
+    },
     {
       "id": "greenhouse-adyen-8111703",
       "company": "Adyen",
@@ -8,7 +178,7 @@
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8111703",
       "posted_date": "2026-11-30",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -18,15 +188,15 @@
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8111699",
       "posted_date": "2026-11-30",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
-      "id": "greenhouse-newrelic-5395056008",
-      "company": "New Relic",
-      "title": "Software Engineer 2",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008",
+      "id": "smartrecruiters-experian-744000164364395",
+      "company": "Experian",
+      "title": "Senior Software Engineer",
+      "location": "Hyderabad",
+      "url": "https://jobs.smartrecruiters.com/experian/744000164364395",
       "posted_date": "2026-11-30",
       "is_new": true,
       "applied": false
@@ -37,6 +207,46 @@
       "title": "Senior/Software Engineer - Data Analytics ",
       "location": "Pune, IN",
       "url": "https://pubmatic.com/job/?gh_jid=5146913008",
+      "posted_date": "2026-11-30",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-stockx-8603920002",
+      "company": "StockX",
+      "title": "Software Development Engineer in Test - Buyer Experience",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/stockx/jobs/8603920002",
+      "posted_date": "2026-11-30",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-zscaler-5278559007",
+      "company": "Zscaler",
+      "title": "Senior Software Development Engineer",
+      "location": "Bangalore, IND",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278559007",
+      "posted_date": "2026-11-30",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-zscaler-5291924007",
+      "company": "Zscaler",
+      "title": "Senior Software Development Engineer- (Rust/C++/Go) + Networking",
+      "location": "Bangalore, IND",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291924007",
+      "posted_date": "2026-11-30",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-zscaler-5267167007",
+      "company": "Zscaler",
+      "title": "Senior Technical Courseware Developer",
+      "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267167007",
       "posted_date": "2026-11-30",
       "is_new": false,
       "applied": false
@@ -88,16 +298,6 @@
       "location": "Bengaluru",
       "url": "https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244",
       "posted_date": "2026-11-27",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "smartrecruiters-experian-744000163862789",
-      "company": "Experian",
-      "title": "Senior Software Engineer",
-      "location": "Hyderabad",
-      "url": "https://jobs.smartrecruiters.com/experian/744000163862789",
-      "posted_date": "2026-11-26",
       "is_new": false,
       "applied": false
     },
@@ -157,16 +357,6 @@
       "title": "Senior Software Engineer \u2013 Tooling & Platform (Terraform)",
       "location": "Bengaluru",
       "url": "https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038",
-      "posted_date": "2026-11-26",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-rubrik-8413157",
-      "company": "Rubrik",
-      "title": "Software Engineer (UI) - Winter Intern",
-      "location": "Bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
       "posted_date": "2026-11-26",
       "is_new": false,
       "applied": false
@@ -282,36 +472,6 @@
       "applied": false
     },
     {
-      "id": "greenhouse-zscaler-5278559007",
-      "company": "Zscaler",
-      "title": "Senior Software Development Engineer",
-      "location": "Bangalore, IND",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278559007",
-      "posted_date": "2026-11-25",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-zscaler-5291924007",
-      "company": "Zscaler",
-      "title": "Senior Software Development Engineer- (Rust/C++/Go) + Networking",
-      "location": "Bangalore, IND",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291924007",
-      "posted_date": "2026-11-25",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-zscaler-5267167007",
-      "company": "Zscaler",
-      "title": "Senior Technical Courseware Developer",
-      "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267167007",
-      "posted_date": "2026-11-25",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "greenhouse-databricks-7647294002",
       "company": "Databricks",
       "title": "Senior Software Engineer - Backend Infrastructure",
@@ -392,16 +552,6 @@
       "applied": false
     },
     {
-      "id": "greenhouse-databricks-8679980002",
-      "company": "Databricks",
-      "title": "Senior SAP Developer",
-      "location": "Bengaluru, India",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679980002",
-      "posted_date": "2026-11-19",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "greenhouse-gravitonresearchcapital-5099344002",
       "company": "Graviton Research Capital",
       "title": "Software Engineer",
@@ -427,16 +577,6 @@
       "title": "Software Engineer- Python",
       "location": "Gurugram, Haryana, India",
       "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8147013002",
-      "posted_date": "2026-11-19",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-inmobi-6898755",
-      "company": "InMobi Advertising",
-      "title": "Machine Learning Engineer II - Backend",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/inmobi/jobs/6898755",
       "posted_date": "2026-11-19",
       "is_new": false,
       "applied": false
@@ -552,16 +692,6 @@
       "applied": false
     },
     {
-      "id": "greenhouse-pubmatic-5250558008",
-      "company": "PubMatic",
-      "title": "Senior/Software Engineer (Agentic AI)",
-      "location": "Pune, IN",
-      "url": "https://pubmatic.com/job/?gh_jid=5250558008",
-      "posted_date": "2026-11-17",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "smartrecruiters-sutherland-744000161998729",
       "company": "Sutherland",
       "title": "Software Full stack Developer",
@@ -672,26 +802,6 @@
       "applied": false
     },
     {
-      "id": "greenhouse-rubrik-8349850",
-      "company": "Rubrik",
-      "title": "Senior Software Engineer - CPD ",
-      "location": "Bengaluru",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8349850?gh_jid=8349850",
-      "posted_date": "2026-11-16",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-rubrik-8349847",
-      "company": "Rubrik",
-      "title": "Software Engineer ",
-      "location": "bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
-      "posted_date": "2026-11-16",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "greenhouse-zoominfo-8883897002",
       "company": "ZoomInfo",
       "title": "Senior Software Engineer",
@@ -722,23 +832,23 @@
       "applied": false
     },
     {
-      "id": "greenhouse-rubrik-8377184",
-      "company": "Rubrik",
-      "title": " Software Engineer - UI Test",
-      "location": "Bangalore, India",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184",
-      "posted_date": "2026-11-12",
-      "is_new": false,
+      "id": "lever-turvo-5e981703-698d-46e1-bf1a-177ba8d055ea",
+      "company": "Turvo",
+      "title": "Senior Software Engineer",
+      "location": "Hyderabad",
+      "url": "https://jobs.lever.co/turvo/5e981703-698d-46e1-bf1a-177ba8d055ea",
+      "posted_date": "2026-11-13",
+      "is_new": true,
       "applied": false
     },
     {
-      "id": "greenhouse-rubrik-8327940",
-      "company": "Rubrik",
-      "title": "Software Engineer - Cloud Native Protection",
-      "location": "Bangalore ",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940",
-      "posted_date": "2026-11-11",
-      "is_new": false,
+      "id": "lever-turvo-d0717ecd-1b7c-4233-be83-c2c700646a07",
+      "company": "Turvo",
+      "title": "Software Engineer",
+      "location": "Hyderabad",
+      "url": "https://jobs.lever.co/turvo/d0717ecd-1b7c-4233-be83-c2c700646a07",
+      "posted_date": "2026-11-13",
+      "is_new": true,
       "applied": false
     },
     {
@@ -802,11 +912,11 @@
       "applied": false
     },
     {
-      "id": "greenhouse-coinbase-8165441",
-      "company": "Coinbase",
-      "title": "Software Engineer, Security Platform",
-      "location": "Remote - India",
-      "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+      "id": "greenhouse-commerceiq-8045822003",
+      "company": "CommerceIQ",
+      "title": "Software Development Engineer - III",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
       "posted_date": "2026-11-05",
       "is_new": false,
       "applied": false
@@ -817,16 +927,6 @@
       "title": "Software Development Engineer - III",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
-      "posted_date": "2026-11-05",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-commerceiq-8045822003",
-      "company": "CommerceIQ",
-      "title": "Software Development Engineer - III",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
       "posted_date": "2026-11-05",
       "is_new": false,
       "applied": false
@@ -848,36 +948,6 @@
       "location": "Noida, Uttar Pradesh, India",
       "url": "https://job-boards.greenhouse.io/sumologic/jobs/8352350",
       "posted_date": "2026-11-04",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-rubrik-8273699",
-      "company": "Rubrik",
-      "title": "Senior Software Engineer - Enterprise AI",
-      "location": "Bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8273699?gh_jid=8273699",
-      "posted_date": "2026-11-03",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-rubrik-8166537",
-      "company": "Rubrik",
-      "title": "Software Engineer (CPD) - Winter Intern",
-      "location": "Bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
-      "posted_date": "2026-11-03",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-rubrik-7956918",
-      "company": "Rubrik",
-      "title": "Software Engineer - IAM",
-      "location": "Pune",
-      "url": "https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918",
-      "posted_date": "2026-11-03",
       "is_new": false,
       "applied": false
     }

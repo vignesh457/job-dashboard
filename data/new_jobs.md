@@ -973,3 +973,13 @@
 - **Adyen** — [Senior Software Engineer (Java)](https://job-boards.greenhouse.io/adyen/jobs/8111703) (Bengaluru) — posted 2026-11-30
 - **Adyen** — [Software Engineer (Java) - Authentication & Tokenization](https://job-boards.greenhouse.io/adyen/jobs/8111699) (Bengaluru) — posted 2026-11-30
 - **New Relic** — [Software Engineer 2](https://job-boards.greenhouse.io/newrelic/jobs/5395056008) (Bangalore, India) — posted 2026-11-30
+
+## 2026-12-01 22:57 UTC — 7 new matching roles
+
+- **Commvault** — [Software Engineer (Python)](https://job-boards.greenhouse.io/commvault/jobs/5440365008) (Bangalore, India; Hyderbad, India; Pune, India) — posted 2026-12-01
+- **Experian** — [Senior Software Engineer](https://jobs.smartrecruiters.com/experian/744000164364395) (Hyderabad) — posted 2026-11-30
+- **ServiceNow** — [Senior Workday Integration Developer](https://jobs.smartrecruiters.com/servicenow/744000164530265) (Hyderabad) — posted 2026-12-01
+- **StockX** — [Software Development Engineer in Test - Buyer Experience](https://job-boards.greenhouse.io/stockx/jobs/8603920002) (Bangalore, India) — posted 2026-11-30
+- **Turvo** — [Senior Software Engineer](https://jobs.lever.co/turvo/5e981703-698d-46e1-bf1a-177ba8d055ea) (Hyderabad) — posted 2026-11-13
+- **Turvo** — [Software Engineer](https://jobs.lever.co/turvo/d0717ecd-1b7c-4233-be83-c2c700646a07) (Hyderabad) — posted 2026-11-13
+- **Zscaler** — [Senior Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5298643007) (Bangalore, IND; Mohali, IND) — posted 2026-12-01
