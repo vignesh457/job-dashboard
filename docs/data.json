@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-01 22:57 UTC",
+  "generated_at": "2026-12-03 04:05 UTC",
   "jobs": [
+    {
+      "id": "smartrecruiters-experian-744000164753980",
+      "company": "Experian",
+      "title": " Software Development Engineer for Test",
+      "location": "Hyderabad",
+      "url": "https://jobs.smartrecruiters.com/experian/744000164753980",
+      "posted_date": "2026-12-02",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-okta-8154916",
+      "company": "Okta",
+      "title": "Senior Software Engineer (NetSuite Developer)",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916",
+      "posted_date": "2026-12-02",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-samsara-7266569",
+      "company": "Samsara",
+      "title": "Senior Software Engineer II ",
+      "location": "Bengaluru - BLR1",
+      "url": "https://www.samsara.com/company/careers/roles/7266569?gh_jid=7266569",
+      "posted_date": "2026-12-02",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-sumologic-8436687",
+      "company": "Sumo Logic",
+      "title": "Senior Software Engineer I",
+      "location": "Noida , Uttar Pradesh , India",
+      "url": "https://job-boards.greenhouse.io/sumologic/jobs/8436687",
+      "posted_date": "2026-12-02",
+      "is_new": true,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-zoominfo-8226018002",
+      "company": "ZoomInfo",
+      "title": "Senior Software Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.zoominfo.com/careers?gh_jid=8226018002",
+      "posted_date": "2026-12-02",
+      "is_new": false,
+      "applied": false
+    },
     {
       "id": "greenhouse-coinbase-8165441",
       "company": "Coinbase",
@@ -9,16 +59,6 @@
       "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
       "posted_date": "2026-12-01",
       "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-commvault-5440365008",
-      "company": "Commvault",
-      "title": "Software Engineer (Python)",
-      "location": "Bangalore, India; Hyderbad, India; Pune, India",
-      "url": "https://job-boards.greenhouse.io/commvault/jobs/5440365008",
-      "posted_date": "2026-12-01",
-      "is_new": true,
       "applied": false
     },
     {
@@ -72,21 +112,41 @@
       "applied": false
     },
     {
-      "id": "greenhouse-pubmatic-5250558008",
-      "company": "PubMatic",
-      "title": "Senior/Software Engineer - Agentic AI",
-      "location": "Pune, IN",
-      "url": "https://pubmatic.com/job/?gh_jid=5250558008",
+      "id": "greenhouse-okta-8317731",
+      "company": "Okta",
+      "title": "Senior Software Engineer - Full Stack",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731",
       "posted_date": "2026-12-01",
       "is_new": false,
       "applied": false
     },
     {
-      "id": "greenhouse-pubmatic-5404529008",
+      "id": "greenhouse-okta-7529446",
+      "company": "Okta",
+      "title": "Senior Software Engineer - Java Developer",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-okta-8195169",
+      "company": "Okta",
+      "title": "Workday Extend Developer ",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/opportunity/8195169?gh_jid=8195169",
+      "posted_date": "2026-12-01",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-pubmatic-5250558008",
       "company": "PubMatic",
-      "title": "Senior Software Engineer - Golang, Linux/Unix, Cloud, Agile Development",
+      "title": "Senior/Software Engineer - Agentic AI",
       "location": "Pune, IN",
-      "url": "https://pubmatic.com/job/?gh_jid=5404529008",
+      "url": "https://pubmatic.com/job/?gh_jid=5250558008",
       "posted_date": "2026-12-01",
       "is_new": false,
       "applied": false
@@ -158,7 +218,7 @@
       "location": "Hyderabad",
       "url": "https://jobs.smartrecruiters.com/servicenow/744000164530265",
       "posted_date": "2026-12-01",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -168,7 +228,7 @@
       "location": "Bangalore, IND; Mohali, IND",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
       "posted_date": "2026-12-01",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -198,7 +258,7 @@
       "location": "Hyderabad",
       "url": "https://jobs.smartrecruiters.com/experian/744000164364395",
       "posted_date": "2026-11-30",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -218,7 +278,7 @@
       "location": "Bangalore, India",
       "url": "https://job-boards.greenhouse.io/stockx/jobs/8603920002",
       "posted_date": "2026-11-30",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -268,16 +328,6 @@
       "location": "Bengaluru, India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
       "posted_date": "2026-11-29",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-okta-7780376",
-      "company": "Okta",
-      "title": "Senior Software Engineer - (Java & System design)",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376",
-      "posted_date": "2026-11-28",
       "is_new": false,
       "applied": false
     },
@@ -412,26 +462,6 @@
       "applied": false
     },
     {
-      "id": "smartrecruiters-grab-744000163621319",
-      "company": "Grab",
-      "title": "Senior Software Engineer, Mobile (iOS)",
-      "location": "Bangalore",
-      "url": "https://jobs.smartrecruiters.com/grab/744000163621319",
-      "posted_date": "2026-11-25",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-samsara-7266569",
-      "company": "Samsara",
-      "title": "Senior Software Engineer II ",
-      "location": "Bengaluru - BLR1",
-      "url": "https://www.samsara.com/company/careers/roles/7266569?gh_jid=7266569",
-      "posted_date": "2026-11-25",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "greenhouse-saucelabs-8303361",
       "company": "Sauce Labs",
       "title": "Senior Software Engineer (Python, Infrastructure, IAM)",
@@ -482,16 +512,6 @@
       "applied": false
     },
     {
-      "id": "greenhouse-databricks-7897431002",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Data + AI Observability",
-      "location": "Bengaluru, India",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7897431002",
-      "posted_date": "2026-11-24",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "lever-mindtickle-2f32712f-bc84-4485-b2fb-99e167f54e21",
       "company": "Mindtickle",
       "title": "SDE-III",
@@ -507,16 +527,6 @@
       "title": "Software Engineer (Routing Protocols/ Systems)",
       "location": "Pune",
       "url": "https://jobs.smartrecruiters.com/aristanetworks/744000163144459",
-      "posted_date": "2026-11-23",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-okta-8195169",
-      "company": "Okta",
-      "title": "Workday Extend Developer ",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8195169?gh_jid=8195169",
       "posted_date": "2026-11-23",
       "is_new": false,
       "applied": false
@@ -742,16 +752,6 @@
       "applied": false
     },
     {
-      "id": "greenhouse-okta-8317731",
-      "company": "Okta",
-      "title": "Senior Software Engineer - Full Stack",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731",
-      "posted_date": "2026-11-16",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "greenhouse-okta-8358353",
       "company": "Okta",
       "title": "Senior Software Engineer - Full Stack Developer",
@@ -767,26 +767,6 @@
       "title": " Senior Software Engineer in Test",
       "location": "Bengaluru, India",
       "url": "https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555",
-      "posted_date": "2026-11-16",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-okta-7529446",
-      "company": "Okta",
-      "title": "Senior Software Engineer - Java Developer",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446",
-      "posted_date": "2026-11-16",
-      "is_new": false,
-      "applied": false
-    },
-    {
-      "id": "greenhouse-okta-8154916",
-      "company": "Okta",
-      "title": "Senior Software Engineer (NetSuite Developer)",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916",
       "posted_date": "2026-11-16",
       "is_new": false,
       "applied": false
@@ -838,7 +818,7 @@
       "location": "Hyderabad",
       "url": "https://jobs.lever.co/turvo/5e981703-698d-46e1-bf1a-177ba8d055ea",
       "posted_date": "2026-11-13",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -848,7 +828,7 @@
       "location": "Hyderabad",
       "url": "https://jobs.lever.co/turvo/d0717ecd-1b7c-4233-be83-c2c700646a07",
       "posted_date": "2026-11-13",
-      "is_new": true,
+      "is_new": false,
       "applied": false
     },
     {
@@ -912,21 +892,21 @@
       "applied": false
     },
     {
-      "id": "greenhouse-commerceiq-8045822003",
-      "company": "CommerceIQ",
-      "title": "Software Development Engineer - III",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
-      "posted_date": "2026-11-05",
-      "is_new": false,
-      "applied": false
-    },
-    {
       "id": "greenhouse-commerceiq-8045817003",
       "company": "CommerceIQ",
       "title": "Software Development Engineer - III",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
+      "posted_date": "2026-11-05",
+      "is_new": false,
+      "applied": false
+    },
+    {
+      "id": "greenhouse-commerceiq-8045822003",
+      "company": "CommerceIQ",
+      "title": "Software Development Engineer - III",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
       "posted_date": "2026-11-05",
       "is_new": false,
       "applied": false

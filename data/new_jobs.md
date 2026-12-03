@@ -983,3 +983,8 @@
 - **Turvo** — [Senior Software Engineer](https://jobs.lever.co/turvo/5e981703-698d-46e1-bf1a-177ba8d055ea) (Hyderabad) — posted 2026-11-13
 - **Turvo** — [Software Engineer](https://jobs.lever.co/turvo/d0717ecd-1b7c-4233-be83-c2c700646a07) (Hyderabad) — posted 2026-11-13
 - **Zscaler** — [Senior Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5298643007) (Bangalore, IND; Mohali, IND) — posted 2026-12-01
+
+## 2026-12-03 04:05 UTC — 2 new matching roles
+
+- **Experian** — [ Software Development Engineer for Test](https://jobs.smartrecruiters.com/experian/744000164753980) (Hyderabad) — posted 2026-12-02
+- **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8436687) (Noida , Uttar Pradesh , India) — posted 2026-12-02
