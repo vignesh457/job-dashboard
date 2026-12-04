@@ -988,3 +988,11 @@
 
 - **Experian** — [ Software Development Engineer for Test](https://jobs.smartrecruiters.com/experian/744000164753980) (Hyderabad) — posted 2026-12-02
 - **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8436687) (Noida , Uttar Pradesh , India) — posted 2026-12-02
+
+## 2026-12-04 05:27 UTC — 5 new matching roles
+
+- **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329) (Bengaluru) — posted 2026-12-03
+- **Okta** — [Senior Software Engineer ](https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023) (Bengaluru) — posted 2026-12-03
+- **Rubrik** — [Software Engineer - Enterprise Apps](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) (Bangalore ) — posted 2026-12-03
+- **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8437563) (Noida, Uttar Pradesh, India) — posted 2026-12-03
+- **Sutherland** — [ASP.NET/Core MVC Application Developer](https://jobs.smartrecruiters.com/sutherland/744000165072010) (Chennai) — posted 2026-12-03
