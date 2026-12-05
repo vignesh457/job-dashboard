@@ -996,3 +996,11 @@
 - **Rubrik** — [Software Engineer - Enterprise Apps](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) (Bangalore ) — posted 2026-12-03
 - **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8437563) (Noida, Uttar Pradesh, India) — posted 2026-12-03
 - **Sutherland** — [ASP.NET/Core MVC Application Developer](https://jobs.smartrecruiters.com/sutherland/744000165072010) (Chennai) — posted 2026-12-03
+
+## 2026-12-05 13:36 UTC — 5 new matching roles
+
+- **Okta** — [Senior Software Development Engineer in Test](https://www.okta.com/company/careers/opportunity/8440234?gh_jid=8440234) (Bengaluru) — posted 2026-12-04
+- **Rubrik** — [Senior Software Engineer - Systems Engineering](https://www.rubrik.com/company/careers/departments/job.8405194?gh_jid=8405194) (Bengaluru, India) — posted 2026-12-04
+- **Sutherland** — [Software Engineer Development](https://jobs.smartrecruiters.com/sutherland/744000165209855) (Bengaluru) — posted 2026-12-04
+- **Toast** — [Senior Software Engineer, Applied AI](https://careers.toasttab.com/jobs?gh_jid=8345741) (Bangalore) — posted 2026-12-04
+- **ZoomInfo** — [Senior Software Engineer - PA183](https://www.zoominfo.com/careers?gh_jid=8687933002) (Bengaluru, Karnataka, India) — posted 2026-12-04

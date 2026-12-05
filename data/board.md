@@ -1,40 +1,47 @@
 # Job Application Board
 
-_Last updated: 2026-12-04 05:27 UTC — 92 open matching roles_
+_Last updated: 2026-12-05 13:36 UTC — 92 open matching roles_
 
 Tick a box after you apply — your progress is preserved across daily runs.
 
+- [ ] **ZoomInfo** — [Senior Software Engineer - PA183](https://www.zoominfo.com/careers?gh_jid=8687933002) · Bengaluru, Karnataka, India · posted 2026-12-04 <!-- id:greenhouse-zoominfo-8687933002 -->
+- [ ] **Toast** — [Senior Software Engineer, Applied AI](https://careers.toasttab.com/jobs?gh_jid=8345741) · Bangalore · posted 2026-12-04 <!-- id:greenhouse-toast-8345741 -->
+- [ ] **Sutherland** — [Software Engineer Development](https://jobs.smartrecruiters.com/sutherland/744000165209855) · Bengaluru · posted 2026-12-04 <!-- id:smartrecruiters-sutherland-744000165209855 -->
+- [ ] **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8352350) · Noida, Uttar Pradesh, India · posted 2026-12-04 <!-- id:greenhouse-sumologic-8352350 -->
+- [ ] **StockX** — [Software Development Engineer in Test - Buyer Experience](https://job-boards.greenhouse.io/stockx/jobs/8603920002) · Bangalore, India · posted 2026-12-04 <!-- id:greenhouse-stockx-8603920002 -->
+- [ ] **StockX** — [Software Development Engineer in Test - Platform](https://job-boards.greenhouse.io/stockx/jobs/8790339002) · Bangalore, India · posted 2026-12-04 <!-- id:greenhouse-stockx-8790339002 -->
+- [ ] **Rubrik** — [Senior Software Engineer - Systems Engineering](https://www.rubrik.com/company/careers/departments/job.8405194?gh_jid=8405194) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-rubrik-8405194 -->
+- [ ] **Okta** — [Demo Engineering Developer](https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8377182 -->
+- [ ] **Okta** — [Senior Fullstack Engineer (Java Heavy + Front End)](https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244) · Bengaluru · posted 2026-12-04 <!-- id:greenhouse-okta-8239244 -->
+- [ ] **Okta** — [Senior Software Development Engineer in Test](https://www.okta.com/company/careers/opportunity/8440234?gh_jid=8440234) · Bengaluru · posted 2026-12-04 <!-- id:greenhouse-okta-8440234 -->
+- [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8039085 -->
+- [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8345577 -->
+- [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329) · Bengaluru · posted 2026-12-04 <!-- id:greenhouse-okta-8432329 -->
+- [ ] **Okta** — [Senior Software Engineer ](https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023) · Bengaluru · posted 2026-12-04 <!-- id:greenhouse-okta-8441023 -->
+- [ ] **Okta** — [Senior Software Engineer - Advanced Threat Protection](https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8242443 -->
+- [ ] **Okta** — [Senior Software Engineer - Android](https://www.okta.com/company/careers/opportunity/8333118?gh_jid=8333118) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8333118 -->
+- [ ] **Okta** — [Senior Software Engineer, Customer Dev Tools (Auth0)](https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8113501 -->
+- [ ] **Okta** — [Senior Software Engineer - Fullstack](https://www.okta.com/company/careers/opportunity/8203481?gh_jid=8203481) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8203481 -->
+- [ ] **Okta** — [Senior Software Engineer - Full Stack](https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8317731 -->
+- [ ] **Okta** — [Senior Software Engineer - Full Stack Developer](https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8358353 -->
+- [ ] **Okta** — [ Senior Software Engineer in Test](https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-7744555 -->
+- [ ] **Okta** — [Senior Software Engineer - Java Developer](https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-7529446 -->
+- [ ] **Okta** — [Senior Software Engineer (NetSuite Developer)](https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916) · Bengaluru · posted 2026-12-04 <!-- id:greenhouse-okta-8154916 -->
+- [ ] **Okta** — [Senior Software Engineer Salesforce](https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-okta-8223817 -->
+- [ ] **Okta** — [Senior Software Engineer – Tooling & Platform (Terraform)](https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038) · Bengaluru · posted 2026-12-04 <!-- id:greenhouse-okta-7765038 -->
+- [ ] **Databricks** — [Senior Software Engineer - Backend Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-databricks-7647294002 -->
+- [ ] **Databricks** — [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-databricks-8829029002 -->
+- [ ] **Databricks** — [Sr Software Engineer - Agentic Applications (Full Stack)](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002) · Bengaluru, India · posted 2026-12-04 <!-- id:greenhouse-databricks-8679982002 -->
+- [ ] **CommerceIQ** — [Software Development Engineer - III](https://job-boards.greenhouse.io/commerceiq/jobs/8045817003) · Bengaluru, Karnataka, India · posted 2026-12-04 <!-- id:greenhouse-commerceiq-8045817003 -->
+- [ ] **CommerceIQ** — [Software Development Engineer - III](https://job-boards.greenhouse.io/commerceiq/jobs/8045822003) · Bengaluru, Karnataka, India · posted 2026-12-04 <!-- id:greenhouse-commerceiq-8045822003 -->
 - [ ] **Sutherland** — [ASP.NET/Core MVC Application Developer](https://jobs.smartrecruiters.com/sutherland/744000165072010) · Chennai · posted 2026-12-03 <!-- id:smartrecruiters-sutherland-744000165072010 -->
-- [ ] **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8437563) · Noida, Uttar Pradesh, India · posted 2026-12-03 <!-- id:greenhouse-sumologic-8437563 -->
 - [ ] **Rubrik** — [Senior Software Engineer - CPD ](https://www.rubrik.com/company/careers/departments/job.8349850?gh_jid=8349850) · Bengaluru · posted 2026-12-03 <!-- id:greenhouse-rubrik-8349850 -->
 - [ ] **Rubrik** — [Software Engineer - Enterprise Apps](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) · Bangalore  · posted 2026-12-03 <!-- id:greenhouse-rubrik-8405589 -->
-- [ ] **Okta** — [Demo Engineering Developer](https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8377182 -->
-- [ ] **Okta** — [Senior Fullstack Engineer (Java Heavy + Front End)](https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244) · Bengaluru · posted 2026-12-03 <!-- id:greenhouse-okta-8239244 -->
-- [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8039085 -->
-- [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329) · Bengaluru · posted 2026-12-03 <!-- id:greenhouse-okta-8432329 -->
-- [ ] **Okta** — [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8345577 -->
-- [ ] **Okta** — [Senior Software Engineer ](https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023) · Bengaluru · posted 2026-12-03 <!-- id:greenhouse-okta-8441023 -->
-- [ ] **Okta** — [Senior Software Engineer - Advanced Threat Protection](https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8242443 -->
-- [ ] **Okta** — [Senior Software Engineer - Android](https://www.okta.com/company/careers/opportunity/8333118?gh_jid=8333118) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8333118 -->
-- [ ] **Okta** — [Senior Software Engineer, Customer Dev Tools (Auth0)](https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8113501 -->
-- [ ] **Okta** — [Senior Software Engineer - Fullstack](https://www.okta.com/company/careers/opportunity/8203481?gh_jid=8203481) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8203481 -->
-- [ ] **Okta** — [Senior Software Engineer - Full Stack](https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8317731 -->
-- [ ] **Okta** — [Senior Software Engineer - Full Stack Developer](https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8358353 -->
-- [ ] **Okta** — [ Senior Software Engineer in Test](https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-7744555 -->
-- [ ] **Okta** — [Senior Software Engineer - Java Developer](https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-7529446 -->
-- [ ] **Okta** — [Senior Software Engineer (NetSuite Developer)](https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916) · Bengaluru · posted 2026-12-03 <!-- id:greenhouse-okta-8154916 -->
-- [ ] **Okta** — [Senior Software Engineer Salesforce](https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8223817 -->
-- [ ] **Okta** — [Senior Software Engineer – Tooling & Platform (Terraform)](https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038) · Bengaluru · posted 2026-12-03 <!-- id:greenhouse-okta-7765038 -->
-- [ ] **Okta** — [Workday Extend Developer ](https://www.okta.com/company/careers/opportunity/8195169?gh_jid=8195169) · Bengaluru, India · posted 2026-12-03 <!-- id:greenhouse-okta-8195169 -->
-- [ ] **CommerceIQ** — [Software Development Engineer - III](https://job-boards.greenhouse.io/commerceiq/jobs/8045822003) · Bengaluru, Karnataka, India · posted 2026-12-03 <!-- id:greenhouse-commerceiq-8045822003 -->
-- [ ] **CommerceIQ** — [Software Development Engineer - III](https://job-boards.greenhouse.io/commerceiq/jobs/8045817003) · Bengaluru, Karnataka, India · posted 2026-12-03 <!-- id:greenhouse-commerceiq-8045817003 -->
-- [ ] **ZoomInfo** — [Senior Software Engineer](https://www.zoominfo.com/careers?gh_jid=8226018002) · Bengaluru, Karnataka, India · posted 2026-12-02 <!-- id:greenhouse-zoominfo-8226018002 -->
 - [ ] **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8436687) · Noida , Uttar Pradesh , India · posted 2026-12-02 <!-- id:greenhouse-sumologic-8436687 -->
 - [ ] **Samsara** — [Senior Software Engineer II ](https://www.samsara.com/company/careers/roles/7266569?gh_jid=7266569) · Bengaluru - BLR1 · posted 2026-12-02 <!-- id:greenhouse-samsara-7266569 -->
 - [ ] **Experian** — [ Software Development Engineer for Test](https://jobs.smartrecruiters.com/experian/744000164753980) · Hyderabad · posted 2026-12-02 <!-- id:smartrecruiters-experian-744000164753980 -->
 - [ ] **Zscaler** — [Senior Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5298643007) · Bangalore, IND; Mohali, IND · posted 2026-12-01 <!-- id:greenhouse-zscaler-5298643007 -->
 - [ ] **Rubrik** — [Software Engineer ](https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847) · bangalore · posted 2026-12-01 <!-- id:greenhouse-rubrik-8349847 -->
-- [ ] **Rubrik** — [Software Engineer - Cloud Native Protection](https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940) · Bangalore  · posted 2026-12-01 <!-- id:greenhouse-rubrik-8327940 -->
 - [ ] **Rubrik** — [Software Engineer - IAM](https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918) · Pune · posted 2026-12-01 <!-- id:greenhouse-rubrik-7956918 -->
 - [ ] **Rubrik** — [ Software Engineer - UI Test](https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184) · Bangalore, India · posted 2026-12-01 <!-- id:greenhouse-rubrik-8377184 -->
 - [ ] **Rubrik** — [Software Engineer (UI) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) · Bangalore · posted 2026-12-01 <!-- id:greenhouse-rubrik-8413157 -->
@@ -48,13 +55,8 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **Zscaler** — [Senior Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5278559007) · Bangalore, IND · posted 2026-11-30 <!-- id:greenhouse-zscaler-5278559007 -->
 - [ ] **Zscaler** — [Senior Software Development Engineer- (Rust/C++/Go) + Networking](https://job-boards.greenhouse.io/zscaler/jobs/5291924007) · Bangalore, IND · posted 2026-11-30 <!-- id:greenhouse-zscaler-5291924007 -->
 - [ ] **Zscaler** — [Senior Technical Courseware Developer](https://job-boards.greenhouse.io/zscaler/jobs/5267167007) · Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND · posted 2026-11-30 <!-- id:greenhouse-zscaler-5267167007 -->
-- [ ] **StockX** — [Software Development Engineer in Test - Buyer Experience](https://job-boards.greenhouse.io/stockx/jobs/8603920002) · Bangalore, India · posted 2026-11-30 <!-- id:greenhouse-stockx-8603920002 -->
 - [ ] **PubMatic** — [Senior/Software Engineer - Data Analytics ](https://pubmatic.com/job/?gh_jid=5146913008) · Pune, IN · posted 2026-11-30 <!-- id:greenhouse-pubmatic-5146913008 -->
 - [ ] **Experian** — [Senior Software Engineer](https://jobs.smartrecruiters.com/experian/744000164364395) · Hyderabad · posted 2026-11-30 <!-- id:smartrecruiters-experian-744000164364395 -->
-- [ ] **Adyen** — [Senior Software Engineer (Java)](https://job-boards.greenhouse.io/adyen/jobs/8111703) · Bengaluru · posted 2026-11-30 <!-- id:greenhouse-adyen-8111703 -->
-- [ ] **Databricks** — [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · posted 2026-11-29 <!-- id:greenhouse-databricks-8829029002 -->
-- [ ] **Databricks** — [Sr Software Engineer - Agentic Applications (Full Stack)](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002) · Bengaluru, India · posted 2026-11-29 <!-- id:greenhouse-databricks-8679982002 -->
-- [ ] **StockX** — [Software Development Engineer in Test](https://job-boards.greenhouse.io/stockx/jobs/8603944002) · Bangalore, India · posted 2026-11-26 <!-- id:greenhouse-stockx-8603944002 -->
 - [ ] **Sauce Labs** — [Software Engineer ](https://job-boards.greenhouse.io/saucelabs/jobs/8185664) · Gurgaon, India · posted 2026-11-26 <!-- id:greenhouse-saucelabs-8185664 -->
 - [ ] **HighRadius** — [Agent Developer Test III](https://www.highradius.com/about/careers-list/?gh_jid=7611164003) · Hyderabad, Telangana, India · posted 2026-11-26 <!-- id:greenhouse-highradius-7611164003 -->
 - [ ] **HighRadius** — [Python SDE-III](https://www.highradius.com/about/careers-list/?gh_jid=7490263003) · Hyderabad, Telangana, India · posted 2026-11-26 <!-- id:greenhouse-highradius-7490263003 -->
@@ -68,7 +70,6 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **DigiCert** — [Senior Software Development Engineer in Test](https://www.digicert.com/careers/?gh_jid=8907074002) · India, Bangalore · posted 2026-11-25 <!-- id:greenhouse-digicert-8907074002 -->
 - [ ] **DigiCert** — [Software Engineer - Fullstack](https://www.digicert.com/careers/?gh_jid=8929241002) · India, Bangalore · posted 2026-11-25 <!-- id:greenhouse-digicert-8929241002 -->
 - [ ] **Mindtickle** — [SDE-III](https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21) · Pune, Maharashtra · posted 2026-11-24 <!-- id:lever-mindtickle-2f32712f-bc84-4485-b2fb-99e167f54e21 -->
-- [ ] **Databricks** — [Senior Software Engineer - Backend Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002) · Bengaluru, India · posted 2026-11-24 <!-- id:greenhouse-databricks-7647294002 -->
 - [ ] **Roku** — [Senior Software Engineer - Kubernetes & Service Mesh](https://www.weareroku.com/jobs/8048097?gh_jid=8048097) · Bengaluru, India · posted 2026-11-23 <!-- id:greenhouse-roku-8048097 -->
 - [ ] **Arista Networks** — [Software Engineer (Routing Protocols/ Systems)](https://jobs.smartrecruiters.com/aristanetworks/744000163144459) · Pune · posted 2026-11-23 <!-- id:smartrecruiters-aristanetworks-744000163144459 -->
 - [ ] **Sureify** — [Software Engineer – Full Stack (US Shift)](https://job-boards.greenhouse.io/sureify/jobs/5435996008) · Hyderabad, India · posted 2026-11-19 <!-- id:greenhouse-sureify-5435996008 -->
@@ -95,4 +96,3 @@ Tick a box after you apply — your progress is preserved across daily runs.
 - [ ] **TrueFoundry** — [Backend Interns](https://app.careerpuck.com/job-board/truefoundry/job/5126892008?gh_jid=5126892008) · India · posted 2026-11-06 <!-- id:greenhouse-truefoundry-5126892008 -->
 - [ ] **TrueFoundry** — [Frontend Intern](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008) · Bengaluru · posted 2026-11-06 <!-- id:greenhouse-truefoundry-5127144008 -->
 - [ ] **Quince** — [Software Development Engineer III (Mobile)](https://job-boards.greenhouse.io/quince/jobs/5417828008) · Bengaluru, Karnataka, India · posted 2026-11-05 <!-- id:greenhouse-quince-5417828008 -->
-- [ ] **Sumo Logic** — [Senior Software Engineer I](https://job-boards.greenhouse.io/sumologic/jobs/8352350) · Noida, Uttar Pradesh, India · posted 2026-11-04 <!-- id:greenhouse-sumologic-8352350 -->
